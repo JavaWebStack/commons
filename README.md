@@ -25,3 +25,4 @@ You can find the current docs on our [website](https://docs.javawebstack.org/fra
     <version>1.0.0</version>
 </dependency>
 ```
+
